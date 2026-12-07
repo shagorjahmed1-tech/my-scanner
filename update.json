@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/shagorjahmed1-tech/my-scanner/releases/download/v1.7/my-scanner-v1.7.apk","notes":"Internal improvement: large-photo scans now use far less memory — image quality is exactly the same.","versionCode":8,"versionName":"1.7"}
+{"apkUrl":"https://github.com/shagorjahmed1-tech/my-scanner/releases/download/v1.8/my-scanner-v1.8.apk","notes":"Fix: tapping Sign in with Google no longer closes the app.","versionCode":9,"versionName":"1.8"}
